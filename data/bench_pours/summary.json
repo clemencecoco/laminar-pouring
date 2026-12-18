@@ -1,0 +1,102 @@
+[
+  {
+    "run": 1,
+    "column": "A",
+    "duration_s": 2.02,
+    "n": 75,
+    "rate_hz": 37.1,
+    "fill_at_end": 0.0,
+    "outcome": "stream missed column",
+    "reason": "level not rising: stream missing column"
+  },
+  {
+    "run": 2,
+    "column": "A",
+    "duration_s": 16.39,
+    "n": 605,
+    "rate_hz": 36.9,
+    "fill_at_end": 0.628,
+    "outcome": "wrong column",
+    "reason": "column D is filling instead"
+  },
+  {
+    "run": 3,
+    "column": "A",
+    "duration_s": 15.8,
+    "n": 588,
+    "rate_hz": 37.2,
+    "fill_at_end": 0.962,
+    "outcome": "target reached",
+    "reason": "target reached"
+  },
+  {
+    "run": 4,
+    "column": "A",
+    "duration_s": 19.07,
+    "n": 714,
+    "rate_hz": 37.4,
+    "fill_at_end": 1.049,
+    "outcome": "target reached",
+    "reason": "target reached"
+  },
+  {
+    "run": 5,
+    "column": "A",
+    "duration_s": 7.74,
+    "n": 290,
+    "rate_hz": 37.5,
+    "fill_at_end": 1.075,
+    "outcome": "overflow",
+    "reason": "overflow: 108% of target"
+  },
+  {
+    "run": 6,
+    "column": "A",
+    "duration_s": 8.43,
+    "n": 315,
+    "rate_hz": 37.4,
+    "fill_at_end": 0.974,
+    "outcome": "target reached",
+    "reason": "target reached"
+  },
+  {
+    "run": 7,
+    "column": "B",
+    "duration_s": 16.78,
+    "n": 620,
+    "rate_hz": 37.0,
+    "fill_at_end": 0.817,
+    "outcome": "wrong column",
+    "reason": "column A is filling instead (+0.31 mL)"
+  },
+  {
+    "run": 8,
+    "column": "B",
+    "duration_s": 0.53,
+    "n": 21,
+    "rate_hz": 40.0,
+    "fill_at_end": 0.099,
+    "outcome": "wrong column",
+    "reason": "column X1 should be empty but has liquid (+0.72 mL)"
+  },
+  {
+    "run": 9,
+    "column": "B",
+    "duration_s": 4.5,
+    "n": 163,
+    "rate_hz": 36.3,
+    "fill_at_end": 0.036,
+    "outcome": "camera occluded",
+    "reason": "camera lost the column for 1 s"
+  },
+  {
+    "run": 10,
+    "column": "A",
+    "duration_s": 11.84,
+    "n": 438,
+    "rate_hz": 37.0,
+    "fill_at_end": 0.994,
+    "outcome": "target reached",
+    "reason": "target reached"
+  }
+]

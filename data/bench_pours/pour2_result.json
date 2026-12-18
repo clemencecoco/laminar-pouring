@@ -1,0 +1,81 @@
+{
+  "column": "A",
+  "result": "stop",
+  "reason": "target reached",
+  "now": {
+    "speed": 0.0,
+    "stop": true,
+    "abort": false,
+    "phase": "stop",
+    "fill": 0.9939,
+    "ml": 0.5,
+    "rate": 0.041,
+    "conf": 1.0,
+    "reason": "target reached",
+    "t": 11.842
+  },
+  "duration_s": 11.842,
+  "final_fill_of_target": 0.9939,
+  "final_fill_of_box": 0.8945,
+  "final_ml": 0.5,
+  "final_rate_per_s": 0.041,
+  "target_frac": 0.9,
+  "lag_s": 0.3,
+  "updates": 438,
+  "update_hz": 37.0,
+  "hold_s": 0,
+  "other_columns_at_end": {
+    "B": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "C": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "D": [
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "phases": [
+    {
+      "phase": "full",
+      "start_s": 0.004,
+      "fill_start": 0.0,
+      "end_s": 7.826,
+      "fill_end": 0.4956
+    },
+    {
+      "phase": "slow",
+      "start_s": 7.852,
+      "fill_start": 0.5008,
+      "end_s": 9.364,
+      "fill_end": 0.7489
+    },
+    {
+      "phase": "slower",
+      "start_s": 9.392,
+      "fill_start": 0.761,
+      "end_s": 10.215,
+      "fill_end": 0.8979
+    },
+    {
+      "phase": "final",
+      "start_s": 10.241,
+      "fill_start": 0.9079,
+      "end_s": 11.813,
+      "fill_end": 0.9861
+    },
+    {
+      "phase": "stop",
+      "start_s": 11.842,
+      "fill_start": 0.9939,
+      "end_s": 11.842,
+      "fill_end": 0.9939
+    }
+  ]
+}

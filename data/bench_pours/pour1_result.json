@@ -1,0 +1,119 @@
+{
+  "column": "B",
+  "result": "abort",
+  "reason": "camera lost the column for 1 s",
+  "now": {
+    "speed": 0.0,
+    "stop": false,
+    "abort": true,
+    "phase": "abort",
+    "fill": 0.0357,
+    "ml": 0.041,
+    "rate": -0.0479,
+    "conf": 0.0,
+    "reason": "camera lost the column for 1 s",
+    "t": 4.495
+  },
+  "duration_s": 4.495,
+  "final_fill_of_target": 0.0357,
+  "final_fill_of_box": 0.0321,
+  "final_ml": 0.041,
+  "final_rate_per_s": -0.0479,
+  "target_frac": 0.9,
+  "lag_s": 0.3,
+  "updates": 163,
+  "update_hz": 36.3,
+  "hold_s": 1.0,
+  "other_columns_at_end": {
+    "A": [
+      1.5,
+      129.0,
+      0.3
+    ],
+    "C": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "D": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "X1": [
+      1.5,
+      125.0,
+      0.3
+    ],
+    "X2": [
+      1.5,
+      134.0,
+      0.3
+    ],
+    "X3": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "X4": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "X5": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "X6": [
+      0.028,
+      3.0,
+      0.0
+    ],
+    "X7": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "X8": [
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "phases": [
+    {
+      "phase": "full",
+      "start_s": 0.003,
+      "fill_start": 0.0419,
+      "end_s": 3.445,
+      "fill_end": 0.0366
+    },
+    {
+      "phase": "hold",
+      "start_s": 3.474,
+      "fill_start": 0.0354,
+      "end_s": 4.469,
+      "fill_end": 0.0357
+    },
+    {
+      "phase": "abort",
+      "start_s": 4.495,
+      "fill_start": 0.0357,
+      "end_s": 4.495,
+      "fill_end": 0.0357
+    }
+  ],
+  "settled_after_3s": {
+    "fill_of_target": 0.0322,
+    "fill_of_box": 0.029,
+    "ml": 0.037,
+    "conf": 0.0,
+    "color": "none",
+    "overshoot_of_target": -0.9678
+  },
+  "images": {
+    "stop": "pour1_stop.png",
+    "final": "pour1_final.png"
+  }
+}
